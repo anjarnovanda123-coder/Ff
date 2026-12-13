@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire MAX",
+  "description": "Kerangka proyek Kotlin Jetpack Compose hasil konversi metadata dari com.dts.freefiremax.apk (com.dts.freefiremax).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
